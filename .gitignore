@@ -1,0 +1,6 @@
+# kit download and local run output stay out of the repo
+kit/
+kit.json
+kit.tar.gz
+out/
+node_modules/
