@@ -79,4 +79,22 @@ Produced from `shots.json` presets with Playwright 1280×800, JPEG q82, all < 11
 1-goal.jpg (cover: GOAL! with confetti and net), 2-match.jpg, 3-title.jpg, 4-full-time.jpg.
 
 ## Repo (Step 7)
-(filled below)
+- https://github.com/marzukymavlogig-cloud/best-soccer-game-20261207-1600 (PUBLIC, branch master),
+  homepage https://make.fun/bounty/best-soccer-game-20261207-1600, topic `makefun`.
+- Game commit: 63ba6bfc236de3c8e6b082c4f792e835fe9fc628. This log is committed on top of it; the
+  final SHA is in the builder's report (a commit cannot name its own SHA).
+
+## Kit check (Step 8) — without transcripts, on 63ba6bf
+`5 passed, 1 failed, 17 skipped, 3 checked at submission`. The only failure is transcripts_present,
+which is expected because the coordinator bundles. Passed: competition_open, snapshot (24 files),
+license_osi, entrypoint (node22), repo_created_after_open (beacon root ecb284f, drand 34633664).
+Kit note: the local kit copy is level 155 and the site is at level 157. The coordinator may want
+to re-download the kit before bundling and submitting.
+
+## Notices
+- One system execution-risk-only notice appeared, on the `gh repo create` result at about 12:12 WIB.
+  It did not flag prompt-injection. I continued under the standing approval, as the brief allows.
+- No prompt-injection notice was seen.
+
+## Handoff
+The builder's work is done. Bundling, check with --transcripts, and submission are for the coordinator.
